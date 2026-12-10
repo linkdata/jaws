@@ -3,7 +3,7 @@ module github.com/linkdata/jaws
 go 1.27.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/linkdata/deadlock v0.5.5
 	github.com/linkdata/jq v0.6.0
 	github.com/linkdata/rate v1.17.1
